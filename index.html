@@ -260,39 +260,37 @@
     <div id="modelQPScreen" class="screen">
         <div class="header"><button class="back-btn" onclick="showScreen('homeScreen')">⬅</button><h1>Model Question Paper</h1></div>
         <div class="content-card">
-            <div class="text-center mb-6 border-b-2 border-gray-300 pb-2">
+            <div class="text-center mb-5 border-b-2 border-gray-300 pb-2">
                 <h2 class="text-2xl font-bold text-emerald-800">Model Question Paper - Maths</h2>
                 <p class="font-bold text-gray-500">Class 5 | Lesson 9: Number Relations | Time: 45 minutes</p>
             </div>
-            <div class="space-y-6 text-gray-800">
-                <div>
-                    <h3 class="font-bold text-lg mb-2 text-blue-800">1. Choose the correct answer:</h3>
-                    <ul class="list-none space-y-4 ml-2">
-                        <li>a) The remainder when any number is divided by 10 is:<br><span class="text-sm font-semibold text-gray-600">( first digit, last digit, sum of digits )</span></li>
-                        <li>b) 15 &times; 6 using the split trick equals:<br><span class="text-sm font-semibold text-gray-600">( 80, 90, 96 )</span></li>
-                    </ul>
-                </div>
-                <div>
-                    <h3 class="font-bold text-lg mb-2 text-blue-800">2. Fill in the blanks:</h3>
-                    <ul class="list-none space-y-3 ml-2">
-                        <li>a) The product of a sum is the _____ of the products.</li>
-                        <li>b) A number ending in 0 or 5 is divisible by _____.</li>
-                    </ul>
-                </div>
-                <div>
-                    <h3 class="font-bold text-lg mb-2 text-blue-800">3. Answer briefly:</h3>
-                    <ul class="list-none space-y-3 ml-2">
-                        <li>a) Find 29 &times; 8 using the split (difference) method.</li>
-                        <li>b) Find the remainder when 3629 is divided by 4.</li>
-                    </ul>
-                </div>
-            </div>
+            <ol class="list-decimal ml-5 space-y-3 text-gray-800 text-[15px]">
+                <li>What determines the remainder when a number is divided by 10?</li>
+                <li>Find 15 × 6 using the split (product of a sum) trick.</li>
+                <li>Fill in the blank: The product of a sum is the _____ of the products.</li>
+                <li>Fill in the blank: A number ending in 0 or 5 is divisible by _____.</li>
+                <li>Find 29 × 8 using the split (difference) method.</li>
+                <li>Find the remainder when 3629 is divided by 4.</li>
+                <li>Find 24 × 9 using the split method.</li>
+                <li>Find the remainder when 3625 is divided by 5.</li>
+                <li>Explain why one of any five consecutive natural numbers will be divisible by 5.</li>
+                <li>Write 12 × 25 using the split (product of a sum) method.</li>
+            </ol>
             <button class="btn-action w-full mt-8 py-3 text-lg" onclick="document.getElementById('modelAnswers').classList.toggle('hidden')">Show Answers 👁️</button>
-            <div id="modelAnswers" class="mt-6 p-5 bg-green-50 rounded-xl hidden border-2 border-green-200 text-green-900">
+            <div id="modelAnswers" class="mt-6 p-5 bg-green-50 rounded-xl hidden border-2 border-green-200 text-green-900 text-sm">
                 <h4 class="font-bold mb-3 text-xl border-b border-green-300 pb-2">Answers:</h4>
-                <p class="font-bold mb-1">1.</p><p class="ml-4 mb-2">a) last digit<br>b) 90</p>
-                <p class="font-bold mb-1">2.</p><p class="ml-4 mb-2">a) sum<br>b) 5</p>
-                <p class="font-bold mb-1">3.</p><p class="ml-4 mb-2">a) 29 × 8 = (30 − 1) × 8 = 240 − 8 = 232<br>b) 29 ÷ 4 = 7 remainder 1, so the remainder is 1</p>
+                <ol class="list-decimal ml-5 space-y-1.5">
+                    <li>The last digit</li>
+                    <li>15 × 6 = (10+5) × 6 = 60+30 = 90</li>
+                    <li>sum</li>
+                    <li>5</li>
+                    <li>29 × 8 = (30−1) × 8 = 240−8 = 232</li>
+                    <li>29 ÷ 4 = 7 remainder 1, so the remainder is 1</li>
+                    <li>24 × 9 = (25−1) × 9 = 225−9 = 216</li>
+                    <li>0 (3625 ends in 5, and 25÷5=5 remainder 0)</li>
+                    <li>Among 5 consecutive numbers, exactly one leaves remainder 0 when divided by 5</li>
+                    <li>12 × 25 = (10+2) × 25 = 250+50 = 300</li>
+                </ol>
             </div>
         </div>
     </div>
@@ -304,35 +302,27 @@
             <button class="flex-1 bg-blue-100 text-blue-700 py-3 rounded-xl font-bold border border-blue-300 shadow-sm hover:bg-blue-200 transition" onclick="window.print()">🖨️ Print</button>
             <button class="flex-1 bg-red-100 text-red-700 py-3 rounded-xl font-bold border border-red-300 shadow-sm hover:bg-red-200 transition" onclick="downloadPDF()">⬇️ Download PDF</button>
         </div>
-        <div class="content-card text-sm mx-4 bg-white" id="printableQP" style="padding: 30px;">
-            <div class="text-center mb-6 border-b-2 border-black pb-3">
-                <h2 class="text-2xl font-bold uppercase tracking-wide">Unit Test</h2>
-                <h3 class="font-bold mt-2 text-lg">Maths - Class 5 | Lesson 9: Number Relations</h3>
+        <div class="content-card mx-4 bg-white" id="printableQP" style="padding: 20px; font-size:12.5px; line-height:1.5;">
+            <div class="text-center mb-4 border-b-2 border-black pb-2">
+                <h2 class="text-xl font-bold uppercase tracking-wide">Unit Test</h2>
+                <h3 class="font-bold mt-1 text-base">Maths - Class 5 | Lesson 9: Number Relations</h3>
+                <p class="text-[11px] text-gray-600 mt-1">Time: 45 minutes | Total: 40 marks</p>
             </div>
-            <div class="space-y-6 text-base">
-                <div>
-                    <h3 class="font-bold mb-3">1. Calculate mentally (4 marks)</h3>
-                    <p class="mb-2">a) 24 × 9</p>
-                    <p>b) 396 ÷ 4</p>
-                </div>
-                <div>
-                    <h3 class="font-bold mb-3">2. Find the remainder (4 marks)</h3>
-                    <p class="mb-2">a) 3625 divided by 5</p>
-                    <p>b) 3626 divided by 2</p>
-                </div>
-                <div>
-                    <h3 class="font-bold mb-3">3. Answer briefly (4 marks)</h3>
-                    <p class="mb-2">a) Explain why one of any five consecutive natural numbers will be divisible by 5.</p>
-                    <p>b) Write 12 × 25 using the split (product of a sum) method.</p>
-                </div>
-                <div>
-                    <h3 class="font-bold mb-3">4. Divisibility (4 marks)</h3>
-                    <p class="leading-relaxed">Check whether 3624, 3630 are divisible by 2, 4, 5 and 10. Where not divisible, find the remainder.</p>
-                    <div class="mt-8 border-b border-dashed border-gray-500 w-full"></div>
-                    <div class="mt-10 border-b border-dashed border-gray-500 w-full"></div>
-                </div>
-            </div>
-            <div class="mt-10 text-center font-bold text-gray-500">***</div>
+            <ol class="list-decimal ml-5 space-y-3">
+                <li>Calculate mentally: 24 × 9. <span class="text-gray-500">(4)</span></li>
+                <li>Calculate mentally: 396 ÷ 4. <span class="text-gray-500">(4)</span></li>
+                <li>Find the remainder when 3625 is divided by 5. <span class="text-gray-500">(4)</span></li>
+                <li>Find the remainder when 3626 is divided by 2. <span class="text-gray-500">(4)</span></li>
+                <li>Write 18 × 7 using the split (product of a sum) method. <span class="text-gray-500">(4)</span></li>
+                <li>Write 19 × 8 using the split (difference) method. <span class="text-gray-500">(4)</span></li>
+                <li>Explain why one of any ten consecutive natural numbers will be divisible by 10. <span class="text-gray-500">(4)</span></li>
+                <li>Write 14 × 25 using the split (product of a sum) method. <span class="text-gray-500">(4)</span></li>
+                <li>Check whether 3624 is divisible by 2, 4, 5 and 10. Where not divisible, find the remainder. <span class="text-gray-500">(4)</span></li>
+                <li>Check whether 3630 is divisible by 2, 4, 5 and 10. Where not divisible, find the remainder. <span class="text-gray-500">(4)</span>
+                    <div class="mt-4 border-b border-dashed border-gray-500 w-full"></div>
+                </li>
+            </ol>
+            <div class="mt-6 text-center font-bold text-gray-500">***</div>
         </div>
     </div>
 
